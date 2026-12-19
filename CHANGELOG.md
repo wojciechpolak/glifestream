@@ -10,6 +10,26 @@ from the Git history and are intentionally high-level.
 
 ## [Unreleased]
 
+## [2.2.1] - 2026-12-19
+
+### Changed
+
+- Updated Python and frontend dependencies, including Pillow 13.
+
+### Fixed
+
+- Run CI checks on Ubuntu 24.04 to keep the Playwright browser tests on a
+  supported platform.
+- Include an issuance time and a unique token ID in Magic Link SSO test
+  tokens.
+
+### Security
+
+- Updated Django to 6.1.4, dnspython to 2.9.2, oauthlib to 4.0.1 and
+  soupsieve to 4.0 to address Dependabot alerts.
+- Updated the frontend development dependencies Vite to 8.4.4 and `ws` to
+  8.23.4 to resolve findings reported by `npm audit`.
+
 ## [2.2.0] - 2026-10-14
 
 ### Added
